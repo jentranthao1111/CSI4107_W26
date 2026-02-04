@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/bubbl/Documents/UOTTAWA/SEM6/CSI3131_OPERATING-SYSTEMS/LABS/LAB1",
+      "program": "/Users/bubbl/Documents/UOTTAWA/SEM6/CSI3131_OPERATING-SYSTEMS/LABS/LAB1/build/Debug/outDebug"
+    }
+  ]
+}
